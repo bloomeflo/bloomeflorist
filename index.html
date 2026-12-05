@@ -766,5 +766,14 @@ function render(){
 addEventListener('hashchange',render);render();
 })();
 </script>
+<!-- Supabase connection -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+  window.bloomeSupabase = window.supabase.createClient(
+    'https://pevghgkmiktjtmtmacbq.supabase.co',
+    'sb_publishable_mliEs2sM3ia_GO5tRtGr6w_W1n7YlKX'
+  );
 
+  console.log('Bloomé Supabase is ready!');
+</script>
 </body></html>
